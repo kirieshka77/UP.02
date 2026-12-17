@@ -9,4 +9,4 @@
 
 Выберите нужную ветку, скачайте её через **Code → Download ZIP** и распакуйте целиком. Для запуска нужны Windows 10 или 11 и .NET Framework 4.8. Папку Seed оставьте рядом с приложением.
 
-[Общий отчёт о практике](https://github.com/kirieshka77/StroyMaterials-WPF/blob/toys/docs/Кулачко.pdf)
+[Общий отчёт о практике](docs/Кулачко.pdf)
